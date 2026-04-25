@@ -1,0 +1,12 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#0d1117"/>
+  <circle cx="1080" cy="72" r="190" fill="#1f6feb" fill-opacity="0.25"/>
+  <circle cx="120" cy="48" r="190" fill="#3fb950" fill-opacity="0.2"/>
+  <rect x="96" y="116" width="1008" height="398" rx="28" fill="#161b22" stroke="#2f81f7" stroke-opacity="0.45"/>
+  <text x="150" y="240" fill="#e6edf3" font-size="62" font-family="Arial, sans-serif" font-weight="700">Interview No-Show Predictor</text>
+  <text x="150" y="304" fill="#8b949e" font-size="34" font-family="Arial, sans-serif">Predict candidate no-shows before they happen</text>
+  <rect x="150" y="354" width="450" height="84" rx="14" fill="#0d1117" stroke="#30363d"/>
+  <text x="180" y="406" fill="#f85149" font-size="34" font-family="Arial, sans-serif" font-weight="700">Risk: 78% (High)</text>
+  <rect x="640" y="354" width="300" height="84" rx="14" fill="#2f81f7"/>
+  <text x="700" y="406" fill="#ffffff" font-size="30" font-family="Arial, sans-serif" font-weight="700">Backup Plan</text>
+</svg>

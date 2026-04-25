@@ -1,0 +1,2 @@
+// Intentionally not used.
+// This project avoids heavy ORMs in runtime per deployment constraints.
